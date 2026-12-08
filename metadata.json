@@ -1,0 +1,6 @@
+{
+  "name": "BeeVrac – Épicerie Vrac & Zéro Déchet à Strasbourg",
+  "description": "Épicerie zéro déchets indépendante & engagée à Cronenbourg, Strasbourg. Produits bio, locaux dans un rayon de 50km, végans et consignés pour toutes vos courses du quotidien.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
